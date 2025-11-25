@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Quinto Workshop de Ciencias Básicas</title>
+<style>
+    :root{
+        --bg:#0f172a;
+        --card:#020617;
+        --accent:#38bdf8;
+        --accent2:#22c55e;
+        --text:#e5e7eb;
+        --muted:#9ca3af;
+    }
+    *{
+        box-sizing:border-box;
+        margin:0;
+        padding:0;
+    }
+    body{
+        font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        background:#020617;
+        display:flex;
+        justify-content:center;
+        padding:40px 10px;
+        color:var(--text);
+    }
+    .poster{
+        width:420px;              /* Formato tipo póster vertical */
+        background:radial-gradient(circle at top, #1d4ed8 0, #020617 55%);
+        border-radius:24px;
+        padding:24px 22px 26px;
+        box-shadow:0 20px 40px rgba(0,0,0,.65);
+        border:1px solid rgba(148,163,184,0.4);
+        position:relative;
+        overflow:hidden;
+    }
+    .poster::before{
+        content:"";
+        position:absolute;
+        inset:-80px;
+        background:
+          radial-gradient(circle at 10% 0%, rgba(56,189,248,.25), transparent 60%),
+          radial-gradient(circle at 90% 0%, rgba(52,211,153,.2), transparent 55%);
+        mix-blend-mode:screen;
+        opacity:.8;
+        pointer-events:none;
+    }
+    .poster-inner{
+        position:relative;
+        z-index:1;
+    }
+
+    .badge{
+        display:inline-flex;
+        align-items:center;
+        gap:6px;
+        padding:4px 10px;
+        border-radius:999px;
+        background:rgba(15,23,42,.75);
+        border:1px solid rgba(148,163,184,.5);
+        font-size:11px;
+        letter-spacing:.08em;
+        text-transform:uppercase;
+        color:var(--muted);
+        margin-bottom:10px;
+    }
+    .badge span.icon{
+        font-size:14px;
+    }
+    .header-title{
+        font-weight:700;
+        font-size:18px;
+        line-height:1.35;
+        margin-bottom:4px;
+    }
+    .header-sub{
+        font-size:12px;
+        color:var(--muted);
+        margin-bottom:14px;
+    }
+    .chip-row{
+        display:flex;
+        flex-wrap:wrap;
+        gap:6px;
+        margin-bottom:18px;
+    }
+    .chip{
+        font-size:11px;
+        padding:4px 8px;
+        border-radius:999px;
+        background:rgba(15,23,42,.85);
+        border:1px solid rgba(148,163,184,.35);
+        color:#e5e7eb;
+    }
+
+    h2{
+        font-size:14px;
+        text-transform:uppercase;
+        letter-spacing:.12em;
+        color:var(--muted);
+        margin:18px 0 6px;
+    }
+    .section{
+        font-size:13px;
+        line-height:1.5;
+        color:#e5e7eb;
+    }
+
+    .grid{
+        margin-top:10px;
+        display:grid;
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+    .card{
+        background:rgba(15,23,42,0.88);
+        border-radius:12px;
+        padding:10px 10px 9px;
+        border:1px solid rgba(148,163,184,.45);
+        display:flex;
+        gap:10px;
+        align-items:flex-start;
+    }
+    .card-icon{
+        width:32px;
+        height:32px;
+        border-radius:999px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:17px;
+        background:radial-gradient(circle at 30% 0%, rgba(248,250,252,.4), transparent 65%);
+        border:1px solid rgba(148,163,184,.7);
+        flex-shrink:0;
+    }
+    .card-body-title{
+        font-size:13px;
+        font-weight:600;
+        margin-bottom:2px;
+        color:#f9fafb;
+    }
+    .card-body-text{
+        font-size:12px;
+        color:var(--muted);
+    }
+
+    .highlight{
+        margin-top:14px;
+        border-radius:14px;
+        padding:10px 10px 9px;
+        background:linear-gradient(135deg, rgba(56,189,248,.22), rgba(37,99,235,.18));
+        border:1px solid rgba(191,219,254,.6);
+        font-size:12px;
+        line-height:1.5;
+        color:#f9fafb;
+    }
+    .highlight strong{
+        font-weight:700;
+    }
+
+    .footer{
+        margin-top:16px;
+        font-size:11px;
+        color:var(--muted);
+    }
+    .footer a{
+        color:var(--accent);
+        text-decoration:none;
+        font-weight:500;
+    }
+    .footer a:hover{
+        text-decoration:underline;
+    }
+
+    .university-tag{
+        margin-top:10px;
+        font-size:11px;
+        color:var(--muted);
+        opacity:.9;
+    }
+    .university-tag span{
+        font-weight:600;
+        color:#e5e7eb;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <div class="poster-inner">
+    
+    <div class="badge">
+      <span class="icon">⚛️</span>
+      <span>Quinto Workshop de Ciencias Básicas</span>
+    </div>
+
+    <div class="header-title">
+      Aplicaciones en Ingeniería con Pygame y Python
+    </div>
+    <div class="header-sub">
+      Física · Química · Matemáticas · Simulación · Programación
+    </div>
+
+    <div class="chip-row">
+      <div class="chip">3 días de conferencias</div>
+      <div class="chip">Retos globales</div>
+      <div class="chip">Aprendizaje interactivo</div>
+      <div class="chip">Proyectos tecnológicos</div>
+    </div>
+
+    <h2>Introducción</h2>
+    <p class="section">
+      Estudiantes y docentes exploraron cómo las ciencias básicas se integran con la tecnología y la ingeniería
+      mediante conferencias y talleres prácticos. El enfoque: usar física, química y matemáticas como base para
+      diseñar herramientas innovadoras y afrontar desafíos del mundo real.
+    </p>
+
+    <h2>Temas principales</h2>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-icon">🎮</div>
+        <div>
+          <div class="card-body-title">Simulación física con Pygame</div>
+          <div class="card-body-text">
+            Aplicación de conceptos de cinemática y dinámica en entornos interactivos, creando simulaciones visuales
+            para reforzar la comprensión de la física.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔌</div>
+        <div>
+          <div class="card-body-title">Circuitos RLC</div>
+          <div class="card-body-text">
+            Análisis de oscilaciones y amortiguamiento usando programación para modelar el comportamiento de
+            circuitos eléctricos en diferentes condiciones.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <div>
+          <div class="card-body-title">Campo eléctrico</div>
+          <div class="card-body-text">
+            Simulación del movimiento de partículas cargadas y fuerzas en Python, visualizando la interacción
+            entre cargas y campos.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💨</div>
+        <div>
+          <div class="card-body-title">Energía eólica</div>
+          <div class="card-body-text">
+            Modelamiento de turbinas, estimación de potencia y energía acumulada para comprender el potencial
+            de las fuentes renovables.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="highlight">
+      <strong>Conclusión:</strong><br>
+      El workshop demostró que la combinación de ciencias básicas y programación es clave para crear soluciones
+      innovadoras. Las simulaciones permitieron aplicar conceptos teóricos en contextos prácticos, impulsando
+      el aprendizaje interactivo y el desarrollo de proyectos tecnológicos.
+    </div>
+
+    <h2>Fuentes</h2>
+    <div class="footer">
+      Universidad Nacional Abierta y a Distancia (UNAD).<br>
+      Grabación del evento:<br>
+      <a href="https://eventos.unad.edu.co/search-result?category_id=4&layout=columns" target="_blank">
+        eventos.unad.edu.co/search-result
+      </a>
+    </div>
+
+    <div class="university-tag">
+      Organiza: <span>UNAD</span> · Quinto Workshop de Ciencias Básicas.
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
